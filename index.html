@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineWatch - Discover Movies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Indie+Flower&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Simple header/navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">CineWatch</div>
+            <ul class="nav-links">
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Your Favorite Movies, All in One Place</h1>
+                <p>Discover, watch, and review the movies you love</p>
+                <a href="#movies" class="cta-button">Explore Movies</a>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="photo-gallery" id="gallery">
+            <h2 class="gallery-title">Behind the Scenes</h2>
+            <div class="photos-container">
+                <!-- Photo 1 -->
+                <div class="photo-item rotate-left">
+                    <img src="https://images.unsplash.com/photo-1489599849228-bed96c3f6dea?w=300&h=350&fit=crop" alt="Movie premiere event">
+                    <p class="photo-caption">Movie Premiere Night 🎬</p>
+                </div>
+
+                <!-- Photo 2 -->
+                <div class="photo-item rotate-right">
+                    <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=300&h=350&fit=crop" alt="Film production">
+                    <p class="photo-caption">On Set Action! 🎥</p>
+                </div>
+
+                <!-- Photo 3 -->
+                <div class="photo-item rotate-left">
+                    <img src="https://images.unsplash.com/photo-1536440936694-6c13cb80b751?w=300&h=350&fit=crop" alt="Movie screening">
+                    <p class="photo-caption">Screening Room 🍿</p>
+                </div>
+
+                <!-- Photo 4 -->
+                <div class="photo-item rotate-right">
+                    <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=300&h=350&fit=crop" alt="Directors">
+                    <p class="photo-caption">Directors Cut ✂️</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured movies section -->
+        <section class="movies-section" id="movies">
+            <h2>Featured This Week</h2>
+            <div class="movies-grid">
+                <!-- Movie card 1 -->
+                <article class="movie-card">
+                    <div class="movie-image" style="background-color: #8B4789;">
+                        <span class="rating">8.2</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>The Hidden Journey</h3>
+                        <p class="year">2025</p>
+                        <p class="description">An epic adventure across unknown lands.</p>
+                        <button class="card-button">Learn More</button>
+                    </div>
+                </article>
+
+                <!-- Movie card 2 -->
+                <article class="movie-card">
+                    <div class="movie-image" style="background-color: #2C5282;">
+                        <span class="rating">7.8</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>City Lights</h3>
+                        <p class="year">2025</p>
+                        <p class="description">A romance story set in a bustling metropolis.</p>
+                        <button class="card-button">Learn More</button>
+                    </div>
+                </article>
+
+                <!-- Movie card 3 -->
+                <article class="movie-card">
+                    <div class="movie-image" style="background-color: #744210;">
+                        <span class="rating">8.5</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Mystery at Midnight</h3>
+                        <p class="year">2025</p>
+                        <p class="description">A thrilling mystery that keeps you guessing.</p>
+                        <button class="card-button">Learn More</button>
+                    </div>
+                </article>
+
+                <!-- Movie card 4 -->
+                <article class="movie-card">
+                    <div class="movie-image" style="background-color: #1B4D3E;">
+                        <span class="rating">7.9</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Forest Secrets</h3>
+                        <p class="year">2024</p>
+                        <p class="description">Discover what lies in the ancient woods.</p>
+                        <button class="card-button">Learn More</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="about-section" id="about">
+            <div class="about-content">
+                <h2>About CineWatch</h2>
+                <p>We're passionate about movies and believe everyone deserves access to quality film content. Our platform brings together movie enthusiasts from around the world to share reviews, recommendations, and discussions about the films we love.</p>
+                
+                <div class="features">
+                    <div class="feature-item">
+                        <h4>Browse</h4>
+                        <p>Explore thousands of movies from different genres and eras.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>Rate & Review</h4>
+                        <p>Share your thoughts and see what others think about your favorite films.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>Discover</h4>
+                        <p>Find new movies based on your preferences and watch history.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="contact-section" id="contact">
+            <h2>Get in Touch</h2>
+            <p>Have questions or suggestions? We'd love to hear from you.</p>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Simple footer -->
+    <footer>
+        <p>&copy; 2025 CineWatch. All rights reserved.</p>
+        <p>Made with care for movie lovers everywhere.</p>
+    </footer>
+
+</body>
+</html>
